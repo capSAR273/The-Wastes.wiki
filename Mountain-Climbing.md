@@ -2,11 +2,12 @@ As you can imagine, the wastes are not without their mountains! You didn't think
 
 ### Effects
 * "You haul yourself up a few more feet"
-* "You pull yourself up the mountain
+* "You pull yourself up the mountain", "You climb further up the mountain"
 * "A gust of wind almost dislodges you from the mountain"
-* 
-* 
-* 
-* 
+* "You notice something in a small rocky crevice," (random item encounter or neutral item encounter)
+* "A bunch of coins slip out of your pocket and tumble down the mountain" (you lose X amount of coins)
+* "You cut your arm on a rock doing X damage" (Lose X HP)
+* "All of your coins slip out of your pocket as you climb"
+* "You slip and fall, the fall is deadly causing you X damage, but you manage to survive but with severe wounds" (Lose X max HP)
 
 If you succeed, you will be told, "You make it to the top of your climb and continue on along mountain."
