@@ -10,7 +10,7 @@ In order to make things easier to find throughout the Wiki, this is the index pa
 1. [Mountain Climbing](https://github.com/capSAR273/The-Wastes/wiki/Mountain-Climbing)
 
 ## Towns
-1. [General Store]
+1. [General Store](https://github.com/capSAR273/The-Wastes/wiki/General-Store)
 1. [Weapon Shops]
 1. [Miner's Wares]
 1. [The Mines]
