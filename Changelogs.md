@@ -49,3 +49,23 @@ Changelog 08/07/15
 
 • Fixed Moving on from lockpicking a door takes 2 presses bug (credit /u/capSAR273)
 
+## 0.6.6
+Changelog 07/07/15
+
+* Fixed Row/Pile text bug for ammo loot
+* Added region based variation for pile of coins encounter
+* Added xp gain from lock picking based on lock difficulty
+* Fixed [-1] combat menu bug
+* Added Locked dungeons
+* Fixed dungeon skipping bug
+* Fixed Angry Lady Encounter skipping bug
+* Added Image for Lab Dungeons
+* Added Three New Dungeon Encounters
+* Fixed Level up wiping the menu bug
+* Added Random Toll gate cost instead of fixed $200
+* Fixed Toll Gate Encounter Population Bug
+* Added Brave monster condition
+* Fixed the Major crash bug when entering the wrong number (found by /u/TheMoonIsFurious [1] )
+* Fixed Towns not spawning bug
+* Added over 200 additions to the faction name generator
+* Fixed the perk menu blocking half of the perks bug
