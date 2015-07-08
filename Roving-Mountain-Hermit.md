@@ -1,0 +1,1 @@
+You'll occasionally bump into this poor soul on the mountains you will inevitably climb (unless you perish before reaching the top). The mountain hermit begs you for money, and you can either choose to make a donation to his pockets, attack him, or ignore him and keep on walking. Note: He packs more of a punch than you think a regular old hermit would!
