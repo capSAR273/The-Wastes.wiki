@@ -1,1 +1,1 @@
-If you are weary from travelling the wastes, stop by a motel or Hostel to rent a room for the night. If you are feeling tycoon-ish, buy the Motel yourself! So far this has not been implemented yet but it is in the works.
+If you are weary from travelling the wastes, stop by a motel or Hostel to rent a room for the night. If you are feeling tycoon-ish, buy the Motel yourself! So far neither of these options have been implemented yet but they are in the works.
