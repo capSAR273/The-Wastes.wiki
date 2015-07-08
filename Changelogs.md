@@ -2,7 +2,6 @@
 Changelog 08/07/15
 
 • Added Six setting Adjustable Volume
-
 • Added ability to rob mad woman with raider blood perk
 • Added Witch of the Wastes
 • Added a few more faction name parts
@@ -44,20 +43,20 @@ Changelog 07/07/15
 * Added Random Toll gate cost instead of fixed $200
 * Fixed Toll Gate Encounter Population Bug
 * Added Brave monster condition
-* Fixed the Major crash bug when entering the wrong number (found by /u/TheMoonIsFurious [1] )
+* Fixed the Major crash bug when entering the wrong number
 * Fixed Towns not spawning bug
 * Added over 200 additions to the faction name generator
 * Fixed the perk menu blocking half of the perks bug
 
 ## Changelog 06/07/15 (Version Unknown)
 
-* Fixed the bug that removed first letter from name (found by /u/KaiserPodge [1] )
+* Fixed the bug that removed first letter from name
 * Fixed dungeon soundtrack not loading
-* Added sinkhole full of bones encounter (credit /u/LazerdongFacemelter [2] )
-* Added sinkhole full of raiders prisoners encounter (credit /u/LazerdongFacemelter [3] )
-* Added Wall of bones encounter (credit /u/TheMoonIsFurious [4] )
-* Added Bloody Wall of bones encounter (credit /u/TheMoonIsFurious [5] )
-* Added Howling Wall of bones encounter (credit /u/TheMoonIsFurious [6] )
+* Added sinkhole full of bones encounter
+* Added sinkhole full of raiders prisoners encounter
+* Added Wall of bones encounter
+* Added Bloody Wall of bones encounter
+* Added Howling Wall of bones encounter
 * Added Sand Creature type to monster generator
 * Added Infirm condition to monster generator
 * Added Retching condition to monster generator
@@ -78,10 +77,10 @@ Changelog 07/07/15
 * Fixed Mountain climbing breaking region count bug
 * Added Sound effects for certain actions
 * Fixed the safety filter wiping and replacing faction leaders
-* Added chance of monsters being Feral (credit /u/TheMoonIsFurious [1] )
+* Added chance of monsters being Feral
 * Added Colour changing health bar
 * Added Coloured weapon names indicating high damage
-* Added Sinkhole full of corpses encounter (credit /u/LazerdongFacemelter [2] )
+* Added Sinkhole full of corpses encounter
 * Nerfed Climbing fall damage significantly
 * Fixed Escapist Perk Multiplier Bug
 * Fixed Toll Gate Bug
