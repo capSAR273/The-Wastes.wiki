@@ -2,11 +2,12 @@ As you explore, you will encounter various territories with different **Region L
 
 ### The region levels are as follows:
 1. Peaceful
-2. Low-Risk
-3.
-4.
-5.
-6.
-7.
-8.
-9. Death Region
+1. Low-Risk
+1. 
+1. 
+1. 
+1. 
+1. 
+1. Deadly
+1. Death
+1. 
