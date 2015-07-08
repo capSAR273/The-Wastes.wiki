@@ -9,7 +9,7 @@ Most towns **(but not all of them)**, will have a general store where you can:
 * Diamonds
 
 ### Buy
-* Pickaxe
+* Pickaxes
 * Lockpicks
 * Scrap
 * Coal
