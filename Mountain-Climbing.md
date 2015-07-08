@@ -5,10 +5,13 @@ As you can imagine, the wastes are not without their mountains! You didn't think
 * "You pull yourself up the mountain", "You climb further up the mountain"
 * "A gust of wind almost dislodges you from the mountain"
 * "A rock falls down from above but misses you"
+* "You get over another large chunk of rock"
 
 ### Positive Effects
 * "You notice something in a small rocky crevice," (random item encounter or neutral item encounter)
 * "You feel the climbing has made you stronger" (+1 Str)
+* "You feel the climbing has made you more agile" (+1 Agi)
+
 ### Negative Effects
 * "A bunch of coins slip out of your pocket and tumble down the mountain" (you lose X amount of coins)
 * "You cut your arm/leg on a rock doing X damage" (Lose X HP)
