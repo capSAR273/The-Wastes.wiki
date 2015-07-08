@@ -11,3 +11,8 @@ As you explore, you will encounter various territories with different **Region L
 1. Deadly
 1. Death
 1. 
+
+### The events causing an increase or decrease in region level are:
+
+* "You hear an explosion in the distance"
+* "You hear a roar in the distance"
