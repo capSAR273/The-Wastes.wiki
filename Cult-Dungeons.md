@@ -1,0 +1,1 @@
+In towns there may be churches or other dungeons that have crazed cultists inside. You can test your fighting skills here, but beware. These dungeons usually have a higher number of baddies than out in the wastes.
