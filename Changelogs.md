@@ -49,8 +49,7 @@ Changelog 07/07/15
 * Added over 200 additions to the faction name generator
 * Fixed the perk menu blocking half of the perks bug
 
-## 0.6.5
-Changelog 06/07/15
+## Changelog 06/07/15 (Version Unknown)
 
 * Fixed the bug that removed first letter from name (found by /u/KaiserPodge [1] )
 * Fixed dungeon soundtrack not loading
@@ -71,8 +70,7 @@ Changelog 06/07/15
 * Added Fragile condition to monster generator
 * Added Delicate condition to monster generator
 
-## 0.6.4
-Changelog 05/07/15
+## Changelog 05/07/15 (Version Unknwon)
 
 * Added Menu Theme Music
 * Added Music for each region
@@ -91,3 +89,51 @@ Changelog 05/07/15
 * Added Bull to Monster Generator
 * Added Slug to Monster Generator
 * Added Chance of Monsters being Wild
+
+## Changelog 04/07/15 (Version Unknown)
+
+* Fleeing has been completely fixed and is now relatively easy
+* Overhauled Mining which now with its own animation
+* Added a counter for multiple enemy encounters like a raider gang or wasps nest
+* Fixed Several encounters where player was rewarded as if killing a creature when fleeing from them
+* Added a monster filter that balances regions so that monsters you get reflect the danger level of the region you     are in (no more 10k hp goliaths in peaceful regions)
+* Added Cobalt Weapon Material
+* Added Pure Cobalt Weapon Material
+* Added Impure Cobalt Weapon Material
+* Added Blood-Cobalt Weapon Material
+* Added Aluminium Weapon Material
+* Added Pure - Aluminium Weapon Material
+* Added Impure - Aluminium Weapon Material
+* Added Blood-- Aluminium Weapon Material
+* Added Chrome Weapon Material
+* Added Pure Chrome Weapon Material
+* Added Impure Chrome Weapon Material
+* Added Blood-Chrome Weapon Material
+
+## Changelog 03/07/15 (Version Unknown)
+
+* Added Mountain Climbing
+* Added 17 Mountain Climbing Events
+* Added Mountain Climbing Graphic
+* Added Mountain Lion Den Encounter
+* Added Greatclub Weapon
+* Added Tanto Weapon
+* Fixed Fleeing making it easier at lower levels
+
+## Changelog 02/07/15 (Version Unknown)
+
+* Added Mutant hunter Encounter
+* Added Master Mutant Hunter Boss
+* Added Mutant Bane Boss
+* Added Mutant Hunter Captain Boss
+* Added Lone Mutant Hunter Boss Encounter
+* Added Metal Chain Weapon
+* Added Pole Weapon
+* Added Mountain Regions
+* Added Mountain Naming system
+* Added 7 Types of rusty vehicle encounters with ability to loot them
+* Added Mountain peak prototype encounter
+* Added Region Art for desert/mountain/city
+* Added Region exploration list in graveyard files
+* Added mountain hermit encounter with three different mountain hermit preset npcs
+* Added mountain boulder encounter
