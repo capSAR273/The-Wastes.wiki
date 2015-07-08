@@ -19,7 +19,7 @@ In order to make things easier to find throughout the Wiki, this is the index pa
 1. [The Fighting Pit](https://github.com/capSAR273/The-Wastes/wiki/The-Fighting-Pit)
 1. [Hostels and Hotels](https://github.com/capSAR273/The-Wastes/wiki/Hostels-and-Hotels)
 1. [Healing Centers](https://github.com/capSAR273/The-Wastes/wiki/Healing-Centers)
-1. [Mercenary Hiring]
+1. [Mercenary Hiring](https://github.com/capSAR273/The-Wastes/wiki/Mercenary-Hiring)
 1. [Shacks](https://github.com/capSAR273/The-Wastes/wiki/Shacks)
 1. [Events in Town](https://github.com/capSAR273/The-Wastes/wiki/Events-in-Town)
 
