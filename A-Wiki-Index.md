@@ -20,6 +20,7 @@ In order to make things easier to find throughout the Wiki, this is the index pa
 1. [Healing Centers]
 1. [Mercenary Hiring]
 1. [Shacks]
+1. [Events in Town](https://github.com/capSAR273/The-Wastes/wiki/Events-in-Town)
 
 ## Unique NPC's
 1. [Roving Mountain Hermit](https://github.com/capSAR273/The-Wastes/wiki/Roving-Mountain-Hermit)
