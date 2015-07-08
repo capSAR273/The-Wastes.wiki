@@ -1,0 +1,3 @@
+Towns have to have some form of entertainment, and the fighting pit is a perfect place for it! Here you can bet on cage matches between two random opponents. If you win your bet of X coins, you win double. If you lose, say goodbye to your coins. 
+
+Besides sitting back and watching two creatures go at it, you can throw your hat into the ring yourself for some coins. If you win the fight, you earn a portion of the money bet on your match. Good luck in the cage adventurer!
