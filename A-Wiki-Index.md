@@ -2,12 +2,14 @@ In order to make things easier to find throughout the Wiki, this is the index pa
 
 [Changelogs!](https://github.com/capSAR273/The-Wastes/wiki/Changelogs)
 
-## The Menu
-1. [Options]
+|## The Menu|
+|------------|
+|1. [Options](https://github.com/capSAR273/The-Wastes/wiki/Options)
 
-## The Player
-1. [Mutations](https://github.com/capSAR273/The-Wastes/wiki/Mutations)
-
+|## The Player
+|-------------
+|1. [Mutations](https://github.com/capSAR273/The-Wastes/wiki/Mutations)
+|
 ## Exploration
 1. [Region Level](https://github.com/capSAR273/The-Wastes/wiki/Region-Level)
 1. [Faction Encounters](https://github.com/capSAR273/The-Wastes/wiki/Faction-Encounters)
