@@ -2,6 +2,9 @@ In order to make things easier to find throughout the Wiki, this is the index pa
 
 [Changelogs!](https://github.com/capSAR273/The-Wastes/wiki/Changelogs)
 
+## The Menu
+1. [Options]
+
 ## The Player
 1. [Mutations](https://github.com/capSAR273/The-Wastes/wiki/Mutations)
 
