@@ -4,6 +4,7 @@ As you can imagine, the wastes are not without their mountains! You didn't think
 * "You haul yourself up a few more feet"
 * "You pull yourself up the mountain", "You climb further up the mountain"
 * "A gust of wind almost dislodges you from the mountain"
+* "A rock falls down from above but misses you"
 
 ### Positive Effects
 * "You notice something in a small rocky crevice," (random item encounter or neutral item encounter)
