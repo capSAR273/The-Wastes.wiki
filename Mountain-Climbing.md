@@ -4,8 +4,10 @@ As you can imagine, the wastes are not without their mountains! You didn't think
 * "You haul yourself up a few more feet"
 * "You pull yourself up the mountain", "You climb further up the mountain"
 * "A gust of wind almost dislodges you from the mountain"
+
 ### Positive Effects
 * "You notice something in a small rocky crevice," (random item encounter or neutral item encounter)
+
 ### Negative Effects
 * "A bunch of coins slip out of your pocket and tumble down the mountain" (you lose X amount of coins)
 * "You cut your arm on a rock doing X damage" (Lose X HP)
