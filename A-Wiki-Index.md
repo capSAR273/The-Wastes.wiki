@@ -9,3 +9,10 @@ In order to make things easier to find throughout the Wiki, this is the index pa
 1. [Faction Encounters](https://github.com/capSAR273/The-Wastes/wiki/Faction-Encounters)
 1. [Mountain Climbing](https://github.com/capSAR273/The-Wastes/wiki/Mountain-Climbing)
 1. 
+
+## Unique NPC's
+1. [Roving Mountain Hermit](https://github.com/capSAR273/The-Wastes/wiki/Roving-Mountain-Hermit)
+1. [The Man Dressed in Black](https://github.com/capSAR273/The-Wastes/wiki/The-Man-Dressed-in-Black)
+1. [Travelling Food Merchant](https://github.com/capSAR273/The-Wastes/wiki/Travelling-Food-Merchant)
+1. [Wasteland Courier](https://github.com/capSAR273/The-Wastes/wiki/Wasteland-Courier)
+1.
