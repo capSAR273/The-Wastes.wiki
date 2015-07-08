@@ -1,0 +1,3 @@
+Here you can mine ore with your pickaxe. If you don't have one, you must buy it from a general store. Your success rate with mining depends on your mining skill, which can be trained and boosted at a Miner's Shop. It also depends on your pickaxe's level, which you can pay to upgrade. 
+
+If you successfully mine a material, you gain XP and a few pieces of Coal, Iron, Silver, Gold, or Diamonds. Each mine has a different material able to be mined. So far pickaxes do not have durability, so you can mine as long as you wish! (This is most likely going to be patched/changed in the future so you can't infinitely level)
