@@ -1,0 +1,1 @@
+This guy has pretty poor weapons compared to the ones you will find in town shops, but if you're in a pinch he comes in handy! He does not carry more than five weapons at a time, so you cannot refresh the list like in a town.
