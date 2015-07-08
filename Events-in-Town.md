@@ -2,3 +2,5 @@ There are a few random events that can occur while in a town. You're not perfect
 
 ### Events
 * A raider will be stalking you, and eventually charges at you, demanding all your money! If you refuse, prepare to fight. If you win the fight, the locals will thank you for your services, and pay you some coins.
+* An old man dies in the night
+* The local combat trainer is teaching a new move (not implemented yet)
