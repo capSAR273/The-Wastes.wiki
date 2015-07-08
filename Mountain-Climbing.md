@@ -19,5 +19,6 @@ As you can imagine, the wastes are not without their mountains! You didn't think
 * "A rock from above falls down hitting you in the arm" (Lose X stat)
 * "All of your coins slip out of your pocket as you climb" (Lose all coins!)
 * "You slip and fall, the fall is deadly causing you X damage, but you manage to survive but with severe wounds" (Lose X max HP)
+* "You slip and fall, the fall is lethal causing you X damage, you die on impact" (Game over)
 
 If you succeed, you will be told, "You make it to the top of your climb and continue on along mountain."
