@@ -3,8 +3,8 @@ As you explore, you will encounter various territories with different **Region L
 ### The region levels are as follows:
 1. Peaceful
 1. Low-Risk
-1. 
-1. 
+1. Moderate
+1. Dangerous
 1. 
 1. 
 1. 
