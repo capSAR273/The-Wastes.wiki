@@ -48,3 +48,46 @@ Changelog 07/07/15
 * Fixed Towns not spawning bug
 * Added over 200 additions to the faction name generator
 * Fixed the perk menu blocking half of the perks bug
+
+## 0.6.5
+Changelog 06/07/15
+
+* Fixed the bug that removed first letter from name (found by /u/KaiserPodge [1] )
+* Fixed dungeon soundtrack not loading
+* Added sinkhole full of bones encounter (credit /u/LazerdongFacemelter [2] )
+* Added sinkhole full of raiders prisoners encounter (credit /u/LazerdongFacemelter [3] )
+* Added Wall of bones encounter (credit /u/TheMoonIsFurious [4] )
+* Added Bloody Wall of bones encounter (credit /u/TheMoonIsFurious [5] )
+* Added Howling Wall of bones encounter (credit /u/TheMoonIsFurious [6] )
+* Added Sand Creature type to monster generator
+* Added Infirm condition to monster generator
+* Added Retching condition to monster generator
+* Added Sickly condition to monster generator
+* Added Weak condition to monster generator
+* Added Defiled condition to monster generator
+* Added Frail condition to monster generator
+* Added Feeble condition to monster generator
+* Added Puny condition to monster generator
+* Added Fragile condition to monster generator
+* Added Delicate condition to monster generator
+
+## 0.6.4
+Changelog 05/07/15
+
+* Added Menu Theme Music
+* Added Music for each region
+* Fixed Levelling up multiple times not happening instantly
+* Fixed Mountain climbing breaking region count bug
+* Added Sound effects for certain actions
+* Fixed the safety filter wiping and replacing faction leaders
+* Added chance of monsters being Feral (credit /u/TheMoonIsFurious [1] )
+* Added Colour changing health bar
+* Added Coloured weapon names indicating high damage
+* Added Sinkhole full of corpses encounter (credit /u/LazerdongFacemelter [2] )
+* Nerfed Climbing fall damage significantly
+* Fixed Escapist Perk Multiplier Bug
+* Fixed Toll Gate Bug
+* Added Mantis To Monster Generator
+* Added Bull to Monster Generator
+* Added Slug to Monster Generator
+* Added Chance of Monsters being Wild
