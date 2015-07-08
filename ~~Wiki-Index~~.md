@@ -1,0 +1,1 @@
+In order to make things easier to find throughout the Wiki, this is the index page. Silly Github for not having page categories.
