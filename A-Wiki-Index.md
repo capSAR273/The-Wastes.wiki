@@ -25,4 +25,5 @@ In order to make things easier to find throughout the Wiki, this is the index pa
 1. [Roving Mountain Hermit](https://github.com/capSAR273/The-Wastes/wiki/Roving-Mountain-Hermit)
 1. [The Man Dressed in Black](https://github.com/capSAR273/The-Wastes/wiki/The-Man-Dressed-in-Black)
 1. [Travelling Food Merchant](https://github.com/capSAR273/The-Wastes/wiki/Travelling-Food-Merchant)
+1. [Travelling Weapon Merchant](https://github.com/capSAR273/The-Wastes/wiki/Travelling-Weapon-Merchant)
 1. [Wasteland Courier](https://github.com/capSAR273/The-Wastes/wiki/Wasteland-Courier)
