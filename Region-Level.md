@@ -5,12 +5,12 @@ As you explore, you will encounter various territories with different **Region L
 1. Low-Risk
 1. Moderate
 1. Dangerous
-1. 
-1. 
-1. 
+1. Severe
+1. Extreme
+1. Insane
 1. Deadly
 1. Death
-1. 
+1. Coming soon, be prepared to die.
 
 ### The events causing an increase or decrease in region level are:
 
