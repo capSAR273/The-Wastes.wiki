@@ -14,17 +14,17 @@ Changelog 08/07/15
 * Added Albino Creature condition to generator
 * Added Helpless Creature condition to generator
 * Added Ancestral Creature condition to generator
-* Added Courier with 24 variant letters for the player (credit /u/TheMoonIsFurious)
+* Added Courier with 24 variant letters for the player
 * Added Text to recognize reaching climbing peak
 * Randomized Lock pick reward between 50 and 500 lock picks
-* Fixed the forever loop in multi-combat bug (found by /u/ryan055)
+* Fixed the forever loop in multi-combat bug
 * Fixed ability to name character nothing
 * Fixed Toll gate encounter spawning in lower level regions
-* Fixed ability to go over max hp with regrowth perk (found by /u/KaiserPodge)
+* Fixed ability to go over max hp with regrowth perk
 * Fixed Desert and Sand Prefix having no effect beyond aesthetic
 * Fixed Mountain Climbing Region Advancement bug
 * Fixed text error in mountain climbing loot encounter
-* Fixed Moving on from lockpicking a door takes 2 presses bug (credit /u/capSAR273)
+* Fixed Moving on from lockpicking a door takes 2 presses bug
 
 
 ## 0.6.6
