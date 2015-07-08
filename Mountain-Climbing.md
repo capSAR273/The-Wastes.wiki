@@ -14,7 +14,7 @@ As you can imagine, the wastes are not without their mountains! You didn't think
 * "You cut your arm/leg on a rock doing X damage" (Lose X HP)
 * "Shortly after the cut your leg/arm begins to swell" (Lose X Agil)
 * "A rock from above falls down hitting you in the arm" (Lose X stat)
-* "All of your coins slip out of your pocket as you climb"
+* "All of your coins slip out of your pocket as you climb" (Lose all coins!)
 * "You slip and fall, the fall is deadly causing you X damage, but you manage to survive but with severe wounds" (Lose X max HP)
 
 If you succeed, you will be told, "You make it to the top of your climb and continue on along mountain."
