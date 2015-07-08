@@ -1,9 +1,9 @@
 As you explore, you will encounter various territories with different **Region Levels**. These determine how dangerous a territory is to your character, and as you progress through, it may randomly level up or down, granting you XP in the process.
 
 ### The region levels are as follows:
-1. Peaceful
-1. Low-Risk
-1. Moderate
+1. Peaceful (Oh look, a withering ant)
+1. Low-Risk (Puny rabid guinea pigs)
+1. Moderate (Poor emaciated Raider thought he was tough)
 1. Dangerous
 1. Severe
 1. Extreme
