@@ -2,14 +2,14 @@ In order to make things easier to find throughout the Wiki, this is the index pa
 
 [Changelogs!](https://github.com/capSAR273/The-Wastes/wiki/Changelogs)
 
-|## The Menu|                                                                       ## The Player|
+|The Menu| The Player|
 |:-------------:|:----------------:|
 |[Options](https://github.com/capSAR273/The-Wastes/wiki/Options)|[Mutations](https://github.com/capSAR273/The-Wastes/wiki/Mutations)
 
 
 
 
-|## Exploration | ## Towns | ## Unique NPC's |
+|Exploration | Towns | Unique NPC's |
 |:---------------:|:-------------:|:----:|
 |[Region Level](https://github.com/capSAR273/The-Wastes/wiki/Region-Level)|[General Store](https://github.com/capSAR273/The-Wastes/wiki/General-Store)|[Roving Mountain Hermit](https://github.com/capSAR273/The-Wastes/wiki/Roving-Mountain-Hermit)|
 |[Faction Encounters](https://github.com/capSAR273/The-Wastes/wiki/Faction-Encounters)|[Weapon Shops](https://github.com/capSAR273/The-Wastes/wiki/Weapon-Shops)|[The Man Dressed in Black](https://github.com/capSAR273/The-Wastes/wiki/The-Man-Dressed-in-Black)|
