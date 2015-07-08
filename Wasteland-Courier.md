@@ -1,0 +1,1 @@
+For some reason this guy is roaming the wastes delivering mail! Be wary, the letters you can open from him might not always be from your kind Aunt Ruth. Sometimes they will have negative effects inside, so open carefully!
