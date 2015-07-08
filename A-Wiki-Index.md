@@ -9,6 +9,18 @@ In order to make things easier to find throughout the Wiki, this is the index pa
 1. [Faction Encounters](https://github.com/capSAR273/The-Wastes/wiki/Faction-Encounters)
 1. [Mountain Climbing](https://github.com/capSAR273/The-Wastes/wiki/Mountain-Climbing)
 
+## Towns
+1. [General Store]
+1. [Weapon Shops]
+1. [Miner's Wares]
+1. [The Mines]
+1. [Cult Dungeons]
+1. [The Fighting Pit]
+1. [Hostels]
+1. [Healing Centers]
+1. [Mercenary Hiring]
+1. [Shacks]
+
 ## Unique NPC's
 1. [Roving Mountain Hermit](https://github.com/capSAR273/The-Wastes/wiki/Roving-Mountain-Hermit)
 1. [The Man Dressed in Black](https://github.com/capSAR273/The-Wastes/wiki/The-Man-Dressed-in-Black)
