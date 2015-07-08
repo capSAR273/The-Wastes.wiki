@@ -1,1 +1,0 @@
-Here are the various factions you will find throughout the Wastes.
