@@ -1,0 +1,1 @@
+There are plenty of groups that claim land across the wastes. If you happen to come across one of them, they might ask you to pay a toll to pass through. If you are feeling frugal, you can chat with them, which will most likely end up in a fight with the whole band!
