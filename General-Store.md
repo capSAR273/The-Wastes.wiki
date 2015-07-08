@@ -1,5 +1,16 @@
-Most towns **(but not all of them)**, will have a general store where you can buy and sell:
+Most towns **(but not all of them)**, will have a general store where you can:
 
+### Sell
+* Scrap
+* Coal
+* Iron
+* Silver
+* Gold
+* Diamonds
+
+### Buy
+* Pickaxe
+* Lockpicks
 * Scrap
 * Coal
 * Iron
