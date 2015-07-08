@@ -1,0 +1,1 @@
+This shop has everything an aspiring miner needs! Here you can buy "Mining for Dummies" to boost your XP from mining to double. You also can improve your mining skill for a number of coins. If you don't already own a pickaxe, buy one here for 100 coins.
