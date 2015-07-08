@@ -13,7 +13,7 @@ In order to make things easier to find throughout the Wiki, this is the index pa
 1. [General Store](https://github.com/capSAR273/The-Wastes/wiki/General-Store)
 1. [Weapon Shops](https://github.com/capSAR273/The-Wastes/wiki/Weapon-Shops)
 1. [Miner's Wares]
-1. [The Mines](https://github.com/capSAR273/The-Wastes/wiki/The-Mines!)
+1. [The Mines](https://github.com/capSAR273/The-Wastes/wiki/The-Mines)
 1. [Cult Dungeons]
 1. [The Fighting Pit]
 1. [Hostels]
