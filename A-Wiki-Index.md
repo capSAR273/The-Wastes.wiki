@@ -15,7 +15,7 @@ In order to make things easier to find throughout the Wiki, this is the index pa
 1. [Miner Wares](https://github.com/capSAR273/The-Wastes/wiki/Miner-Wares)
 1. [The Mines](https://github.com/capSAR273/The-Wastes/wiki/The-Mines)
 1. [Cult Dungeons](https://github.com/capSAR273/The-Wastes/wiki/Cult-Dungeons)
-1. [The Fighting Pit]
+1. [The Fighting Pit](https://github.com/capSAR273/The-Wastes/wiki/The-Fighting-Pit)
 1. [Hostels]
 1. [Healing Centers]
 1. [Mercenary Hiring]
