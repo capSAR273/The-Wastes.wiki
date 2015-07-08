@@ -1,0 +1,1 @@
+Although this feature isn't finished yet, the player will be able to hire mercenaries to accompany them throughout the wastes! Stay tuned for more about Mercs in the future.
