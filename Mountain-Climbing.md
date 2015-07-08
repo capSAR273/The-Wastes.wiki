@@ -11,7 +11,9 @@ As you can imagine, the wastes are not without their mountains! You didn't think
 
 ### Negative Effects
 * "A bunch of coins slip out of your pocket and tumble down the mountain" (you lose X amount of coins)
-* "You cut your arm on a rock doing X damage" (Lose X HP)
+* "You cut your arm/leg on a rock doing X damage" (Lose X HP)
+* "Shortly after the cut your leg/arm begins to swell" (Lose X Agil)
+* "A rock from above falls down hitting you in the arm" (Lose X stat)
 * "All of your coins slip out of your pocket as you climb"
 * "You slip and fall, the fall is deadly causing you X damage, but you manage to survive but with severe wounds" (Lose X max HP)
 
