@@ -5,7 +5,8 @@ In order to make things easier to find throughout the Wiki, this is the index pa
 |The Menu| The Player|
 |:-------------:|:----------------:|
 |[Options](https://goo.gl/LftnrF)|[Mutations](https://goo.gl/a8yM1p)|
-| | [Looting](https://goo.gl/i8hmY0)
+|-| [Looting](https://goo.gl/i8hmY0)|
+|-| [Trading with NPC's](https://goo.gl/4UqyJZ)
 
 
 
