@@ -1,3 +1,53 @@
+## 0.6.8
+Changelog 09/07/15
+
+* Added New Crater regions
+* Fixed the wasteland bard/bonewall broken encounter text (credit /u/capSAR273 [1] )
+* Fixed Old Radio Scrap text bug
+* Fixed Desert creature encounter text error
+* Fixed Guitar no theme music bug
+* Fixed Pool of Radioactive waste no menu bug
+* Added Five New wasteland courier letters
+* Added Shimmering Weapon Condition
+* Added Burnt Weapon Condition
+* Added Size Variants for Mountain Regions Art
+* Added Lots of Desert fotprints encounters
+* Added Rusty boat desert encounter
+* Added Desert Storm Encounter
+* Added Pack of Sandmen Encounter
+* Added furious new city shack encounter
+* Added Abandoned city shack encounter
+* Added Broken Sand timer encounter
+* Added Mole to creature generator
+* Added Fox to creature generator
+* Added Vulture to creature generator
+* Added Owl to creature generator
+* Added Thing to creature generator
+* Added Psychotic Creature condition to generator
+* Added Young Creature condition to generator
+* Added Immortal Creature condition to generator
+* Added Old Creature condition to generator
+* Added Mortally Wounded Creature condition to generator
+* Added Rabid Creature condition to generator
+* Added Slow Creature condition to generator
+* Added Cricket Bat Weapon
+* Added Tanto Weapon
+* Added Lots of Training and Practice weapons
+* Added Baton and Police Baton Weapon
+* Added Butterfly Knife Weapon
+* Added Pocket Knife Weapon
+* Added Pocket Cleaver Weapon
+* Added Barbed Wire Board Weapon
+* Added Pitchfork Weapon
+* Added Sawblade on a stick Weapon
+* Added Trench Knife Weapon
+* Added Trident Weapon
+* Added Greatsword Weapon
+* Added Claymore Weapon
+* Added Sickle Weapon
+* Added Shortsword Weapon
+* Added Longsword Weapon
+
 ## 0.6.7
 Changelog 08/07/15
 
