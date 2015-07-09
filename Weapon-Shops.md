@@ -2,4 +2,4 @@ You can't survive in the wastes very long without a good weapon  at your side! M
 
 Each weapon has it's own damage and durability, it is usually a good idea to pick one with a decent balance of both.
 
-You can also use the [Workbench](https://github.com/capSAR273/The-Wastes/wiki/Workbenches-and-Repairing) at any weapon shop to repair your gear!
+You can also use the [Workbench](https://goo.gl/iRqXc1) at any weapon shop to repair your gear!
