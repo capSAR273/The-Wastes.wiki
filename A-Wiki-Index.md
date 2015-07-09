@@ -11,6 +11,7 @@ In order to make things easier to find throughout the Wiki, this is the index pa
 
 |Exploration | Towns | Unique NPC's |
 |:---------------:|:-------------:|:----:|
+|[Region Types](
 |[Faction Encounters](https://github.com/capSAR273/The-Wastes/wiki/Faction-Encounters)|[General Store](https://github.com/capSAR273/The-Wastes/wiki/General-Store)|[Roving Mountain Hermit](https://github.com/capSAR273/The-Wastes/wiki/Roving-Mountain-Hermit)|
 |[Mountain Climbing](https://github.com/capSAR273/The-Wastes/wiki/Mountain-Climbing)|[Weapon Shops](https://github.com/capSAR273/The-Wastes/wiki/Weapon-Shops)|[The Man Dressed in Black](https://github.com/capSAR273/The-Wastes/wiki/The-Man-Dressed-in-Black)|
 |[Region Level](https://github.com/capSAR273/The-Wastes/wiki/Region-Level)|[Miner Wares](https://github.com/capSAR273/The-Wastes/wiki/Miner-Wares)|[Travelling Food Merchant](https://github.com/capSAR273/The-Wastes/wiki/Travelling-Food-Merchant)|
