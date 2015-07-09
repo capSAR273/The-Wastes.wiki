@@ -11,7 +11,7 @@ In order to make things easier to find throughout the Wiki, this is the index pa
 
 |Exploration | Towns | Unique NPC's |
 |:---------------:|:-------------:|:----:|
-|[Region Types](https://github.com/capSAR273/The-Wastes/wiki/Region-Types)|[Events in Town](https://github.com/capSAR273/The-Wastes/wiki/Events-in-Town) | [Roving Mountain Hermit](https://github.com/capSAR273/The-Wastes/wiki/Roving-Mountain-Hermit)
+|[Region Types](https://goo.gl/Jje17L)|[Events in Town](https://goo.gl/XI3rhM) | [Roving Mountain Hermit](https://github.com/capSAR273/The-Wastes/wiki/Roving-Mountain-Hermit)
 |[Faction Encounters](https://github.com/capSAR273/The-Wastes/wiki/Faction-Encounters)|[General Store](https://github.com/capSAR273/The-Wastes/wiki/General-Store)|[The Man Dressed in Black](https://github.com/capSAR273/The-Wastes/wiki/The-Man-Dressed-in-Black)|
 |[Mountain Climbing](https://github.com/capSAR273/The-Wastes/wiki/Mountain-Climbing)|[Weapon Shops](https://github.com/capSAR273/The-Wastes/wiki/Weapon-Shops)|[Travelling Food Merchant](https://github.com/capSAR273/The-Wastes/wiki/Travelling-Food-Merchant)|
 |[Region Level](https://github.com/capSAR273/The-Wastes/wiki/Region-Level)|[Miner Wares](https://github.com/capSAR273/The-Wastes/wiki/Miner-Wares)|[Travelling Weapon Merchant](https://github.com/capSAR273/The-Wastes/wiki/Travelling-Weapon-Merchant)|
