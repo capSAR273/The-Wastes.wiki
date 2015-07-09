@@ -2,7 +2,7 @@
 Changelog 09/07/15
 
 * Added New Crater regions
-* Fixed the wasteland bard/bonewall broken encounter text (credit /u/capSAR273 [1] )
+* Fixed the wasteland bard/bonewall broken encounter text
 * Fixed Old Radio Scrap text bug
 * Fixed Desert creature encounter text error
 * Fixed Guitar no theme music bug
