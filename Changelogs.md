@@ -1,4 +1,4 @@
-## 0.6.8
+## 0.6.8 [Link](http://www.mediafire.com/download/u878y3dy1moealm/TheWastes+0.6.8.zip)
 Changelog 09/07/15
 
 * Added New Crater regions
