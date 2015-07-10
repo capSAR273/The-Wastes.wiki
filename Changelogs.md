@@ -1,3 +1,26 @@
+## 0.6.9 [Link](http://www.mediafire.com/download/4ub1c9451v885nr/TheWastes+0.6.9.zip) 
+Changelog 10/07/15
+
+Apologies for the lateness of today's update, was working from 4pm-2am yesterday on a day I thought was my day off, also I've been working almost exclusively on this inventory system which I want to bring out in tomorrows update!
+* Fixed cut arm text bug
+* Fixed Shimmering wood weapon bug
+* Fixed Splintered weapon damage
+* Fixed Shack Empty interior escape bug
+* Fixed Pack of Sandmen no spawn bug
+* Fixed Equip weapon text bug
+* Fixed Ant mound text bug
+* Fixed Mysterious Man No death encounter (credit /u/capSAR273 [1] )
+* Added Kicked Ore Rock Encounter (credit /u/capSAR273 [2] )
+* Added Dead Mountain Man encounter
+* Added Dead Hiker encounter
+* Added New Courier letters
+* Added Charred Weapon Condition
+* Added Chipped Weapon Condition
+* Added Lightly Chipped Weapon Condition
+* Added Heavily Chipped Weapon Condition
+* Added 9 Raiders Playing Baseball encounter (credit /u/trizeno [3] )
+* Added Buzzards encounter (credit /u/KaiserPodge [4] )
+
 ## 0.6.8 [Link](http://www.mediafire.com/download/u878y3dy1moealm/TheWastes+0.6.8.zip)
 Changelog 09/07/15
 
