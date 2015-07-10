@@ -9,8 +9,8 @@ Apologies for the lateness of today's update, was working from 4pm-2am yesterday
 * Fixed Pack of Sandmen no spawn bug
 * Fixed Equip weapon text bug
 * Fixed Ant mound text bug
-* Fixed Mysterious Man No death encounter (credit /u/capSAR273 [1] )
-* Added Kicked Ore Rock Encounter (credit /u/capSAR273 [2] )
+* Fixed Mysterious Man No death encounter
+* Added Kicked Ore Rock Encounter
 * Added Dead Mountain Man encounter
 * Added Dead Hiker encounter
 * Added New Courier letters
@@ -18,8 +18,8 @@ Apologies for the lateness of today's update, was working from 4pm-2am yesterday
 * Added Chipped Weapon Condition
 * Added Lightly Chipped Weapon Condition
 * Added Heavily Chipped Weapon Condition
-* Added 9 Raiders Playing Baseball encounter (credit /u/trizeno [3] )
-* Added Buzzards encounter (credit /u/KaiserPodge [4] )
+* Added 9 Raiders Playing Baseball encounter
+* Added Buzzards encounter
 
 ## 0.6.8 [Link](http://www.mediafire.com/download/u878y3dy1moealm/TheWastes+0.6.8.zip)
 Changelog 09/07/15
