@@ -1,3 +1,48 @@
+## 0.7.0 [Link](http://www.mediafire.com/download/ldcod7ksmuwzbw6/TheWastes+0.7.zip)
+Changelog 11/07/15 UPDATE 0.7!
+
+Today has been a lot of work, mostly banging my head on the wall trying to get all this inventory stuff off the ground, we have made some progress but it will take some time, in the meantime todays update should expand weapons a bit more mostly added low-level stuff but atomic weapons will be kickass if you find them, I have also halved the lockpicking difficulty and added visual representation of how many lockpicks you have left as per popular request and have updated the special move system with something that may make you super overpowered for a brief time at higher levels so keep an eye out. There is a new perk you mountain climbing haters will want to try and Lastly graveyard files should now accurately depict the players journey across numerous regions so you hardy region travelers will have quite the file at the end of your run.
+* Lockpicking difficulty halved
+* Added Lockpick counter to main menu
+* Fixed Mail man no screen clear bug
+* Fixed the money not showing as $ on main menu
+* Fixed Music Man Star graphic
+* Added Legendary weapon loot (credit /u/Pyromanical [1] )
+* Fixed some mountain climbing injury events hidden
+* Fixed special move name space bug
+* Added 6 extra move names for the special move generator
+* Added an extra move effect to special move generator
+* Added five new wasteland courier letters
+* Added proper region visit narration text to graveyard files
+* Fixed got with the winds text bug
+* Fixed old storefront text bug
+* Fixed per turn mutations and regrowth not happening during combat
+* Added exit option in options menu (credit /u/capSAR273 [2] )
+* Added Defective Weapon Condition
+* Added Slightly Bent Weapon Condition
+* Added Bent Weapon Condition
+* Added Very Bent Weapon Condition
+* Added Atomic Weapon Condition
+* Added Reforged Weapon Condition
+* Added Slightly Rusty Weapon Conditon
+* Added Rusty Weapon Condition
+* Added Very Rusty Weapon Condition
+* Added Luminous Weapon Condition
+* Added Moss-Covered Weapon Condition
+* Added Fine Weapon Condition
+* Added Light Weapon Condition
+* Added Lightly Scratched Weapon Condition
+* Added Scratched Weapon Condition
+* Added Heavily Scratched Weapon Condition
+* Added Combat Weapon Condition
+* Added Knuckle Dusters
+* Added Nail Knuckles
+* Added Nunchucks Weapon
+* Added Nail Coated Nunchucks Weapon
+* Added Razor Nunchucks Weapon
+* Added Sawblade Nunchucks Weapon
+* Added Maggots to monster generator
+
 ## 0.6.9 [Link](http://www.mediafire.com/download/4ub1c9451v885nr/TheWastes+0.6.9.zip) 
 Changelog 10/07/15
 
