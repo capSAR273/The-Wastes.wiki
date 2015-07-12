@@ -1,0 +1,1 @@
+Crater beasts are the horrible remanants of life in the highly radiated craters you may find from time to time, they are unlike any other fixed monster as they can have absolutely any stats, you may find a weak little crater beast with no more health than a worm or in more dangerous parts of the wastes you may find one with 1000 hp that does 50 damage per hit, beware!
