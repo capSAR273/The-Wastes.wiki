@@ -1,3 +1,48 @@
+## 0.7.1  [Link](http://www.mediafire.com/download/mir0q234pmzuiru/TheWastes+0.7.1.zip)
+Changelog 12/07/15
+
+Hello guys, more hard work on the inventory system but little progress at the moment, to counter that a lot of new features have been added, this is by far the biggest encounter update ever.
+to summarize the update it adds, 9 bugfixes, A new dungeon and two new dungeon types, 15 new encounters, a new building in towns, a new mutation, new town names, 2 new monsters, a new monster type and the chance for monsters to now be different colors (including a special super rare one) and town text files are no longer saved.
+
+* Added Raider outpost dungeons
+* Added lone ant in nest encounter
+* Added abandoned ant nest encounter
+* Fixed Always show as locked for tracker bug
+* Fixed massive elite loot bug (credit /u/LeVentNoir [1] )
+* Fixed defective weapon text
+* Added Atomic dungeon types
+* Added Lonely dungeon types
+* Added Dead Cactus encounter
+* Set inner city raider outpost encounter to city ruins only
+* Added Talking monster condition
+* Added Whispering monster condition
+* Added Tamed Monster condition
+* Added Raider blood perk use during raider group encounter
+* Added Colored Monster system with 7 colours (1 super mega rare)
+* Added Bloat brained monster head condition
+* Added leg cut encounger
+* Extended arm cut encounter
+* Added no cut encounter
+* Added pair of creatures encounter
+* Added Pack of creatures encounter
+* Reduced region level requirement for single creature encounter
+* Fixed Mad Woman Exit bug
+* Added new raider region level encounters
+* Added Find coin encounter
+* Added Negative Coins encounter
+* Added Weasel Monster
+* Added Lobster Monster
+* Added New Black Vial Mutation
+* Added Mountain Monk Encounter
+* Added New Desert Names
+* Added Mountain Rock Pile Encounter
+* Changed mining town building spawn rates
+* Added the start of slave towns to the game (needs work)
+* Added Elite Weapon Stores to town that sell high level weapons(credit /u/pyromantical [2] )
+* Fixed Skilled mutation bug
+* Towns get removed once used by default now (credit /u/fastfinge [3] )
+* Fixed Thief misspelling for boss name (credit /u/fastfinge [4] )
+
 ## 0.7.0 [Link](http://www.mediafire.com/download/ldcod7ksmuwzbw6/TheWastes+0.7.zip)
 Changelog 11/07/15 UPDATE 0.7!
 
