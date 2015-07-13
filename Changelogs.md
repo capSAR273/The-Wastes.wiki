@@ -1,3 +1,45 @@
+* ## 0.7.2 [Link](http://www.mediafire.com/download/lvx8p8p8vjpb6ww/TheWastes+0.7.2.zip)
+Changelog 13/07/15
+
+Hey guys, today has been quite a lazy day, aside from lots of bugfixes the most notable changes are the ability to flee from dungeons now and the ability to change the screen size, also you can sort of play guitar freely in the options menu, its placeholder for the bard features I'll be coding int the future. Tomorrow I'm looking to potentially change the way the game looks and to add a few more encounters and region subtypes.
+In summary today's additions are, 15 Bug fixes, 4 new weapon conditions, 4 new monsters, 1 new weapon material, 8 new encounters (some not listed here)
+
+* Added Titan regionsubtype (to be worked on)
+* Fixed Op_Boss bug
+* Added Glistening condition
+* Added Badly forged condition
+* Added Well forged condition
+* Added Notched Weapon condition
+* Added Nickel Weapon material
+* Added New warning sign encounter
+* Added ability to play the guitar yourself in the menu
+* Added ability to change game to fullscreen in settings
+* Fixed family moves in town text bug
+* Fixed Town text grammar issue
+* Fixed old storefront no clear bug
+* Fixed travelling nomad no pretext bug
+* Fixed Dungeon Menu line bar size
+* Added Ability to flee dungeons
+* Added Hyena to monster generator
+* Added Flea to monster generator
+* Added Tumorous monster condition (credit /u/VyRe40 [1] )
+* Added advanced town raider encounters with raiderblood
+* Fixed town raider flee reward bug
+* Fixed town raider cin option bug
+* Added glowing cyan colour for special encounter options
+* Fixed carpile hermit flee loot bug
+* Fixed glass cut text bug
+* Added Beggar town encounter
+* Added Ram to monster generator
+* Added Sheep to monster generator
+* Fixed Immortal creature level up spam bug
+* Removed currently redundant ore base town events
+* Fixed Pack spotted town event now completely random
+* Fixed Raider group town event text
+* Expanded cult names with 3 new parts
+* Fixed two encounters not showing bug
+* Added ability to rob weapon merchant
+
 ## 0.7.1  [Link](http://www.mediafire.com/download/mir0q234pmzuiru/TheWastes+0.7.1.zip)
 Changelog 12/07/15
 
