@@ -1,1 +1,1 @@
-Here you can play around with the weapon and enemy generators, adjust the volume of in-game music, and even generate your own random guitar song!
+Here you can play around with the weapon and enemy generators, adjust the volume of in-game music, and even generate your own random guitar song! The option to make the game fullscreen is also available now, which makes the window resizable as well.
