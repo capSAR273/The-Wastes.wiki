@@ -1,4 +1,4 @@
-* ## 0.7.2 [Link](http://www.mediafire.com/download/lvx8p8p8vjpb6ww/TheWastes+0.7.2.zip)
+## 0.7.2 [Link](http://www.mediafire.com/download/lvx8p8p8vjpb6ww/TheWastes+0.7.2.zip)
 Changelog 13/07/15
 
 Hey guys, today has been quite a lazy day, aside from lots of bugfixes the most notable changes are the ability to flee from dungeons now and the ability to change the screen size, also you can sort of play guitar freely in the options menu, its placeholder for the bard features I'll be coding int the future. Tomorrow I'm looking to potentially change the way the game looks and to add a few more encounters and region subtypes.
