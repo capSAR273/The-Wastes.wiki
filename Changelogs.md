@@ -1,37 +1,37 @@
 ## 0.7.3 [Link](http://www.mediafire.com/download/48rk537j54b2sb3/TheWastes+0.7.3.zip)
 Changelog 14/07/15 Version 0.7.3
 
-Hey guys, today was another busy one but I fixed numerous bugs especially those pesky infinite loop bugs (im looking at you brown-robed man) aside from that the biggest news today is the addition of intelligence! that's right you can now get smarter, the skill has been integrated into the game like the others, intelligence effects the amount of xp you gain from doing things, this means that with a high level of intelligence you will be levelling up quicker which is especially helpful as the requirement to level up gets higher. I have also added the beginnings of the sub-region system, you may encounter stormy or titan regions but they are generally placeholders at the moment.
+Hey guys, today was another busy one but I fixed numerous bugs especially those pesky infinite loop bugs (im looking at you brown-robed man) aside from that the biggest news today is the addition of intelligence! that's right you can now get smarter, the skill has been integrated into the game like the others, intelligence effects the amount of xp you gain from doing things, this means that with a high level of intelligence you will be levelling up quicker which is especially helpful as the requirement to level up gets higher. I have also added the beginnings of the sub-region system, you may encounter stormy or titan regions but they are generally placeholders at the moment. 
 
 The plan for subregions is that instead of having your same old generic "deserts" and "ruins" you will have mixes of sub regions that will change things, so you might find a desert full of titans or a completely lifeless crater, by having sub region types we can diversify each region so every desert/mountain and ruin won't play and feel identical, in the farther future there are even plans for themes, you might find a titan-region plagued with invading mutants all while adhering to a wild west theme, wouldn't that be fun.
 
-• Expanded and buffed coin gambler perk
-• Added Great weapon dungeon loot
-• Added 3 dud dungeon loot encounters
-• Added 3 skill magazines to dungeon loot
-• Added one new skill book to dungeon loot
-• Fixed chance of $0 from coin gambler
-• Fixed Brown-robed monk bugs (credit /u/LeVentNoir)
-• Fixed Titan loop bug (credit /u/LeVentNoir)
-• Fixed Titan loot issue
-• Fixed Notched condition text bug
-• Added Intelligence skill to the game
-• Buffed Studdedskin perk to do 5x damage
-• Added Intelligence response to coin in rock
-• Fixed weird weapon scrap bug
-• Added Scrap master perk (credit /u/TheMoonIsFurious)
-• Fixed nomad passing cls bug
-• Fixed hermit in town text bug
-• Fixed Goliath titan flee reward bug
-• Fixed titan flee reward bug
-• Fixed Coin gambler display bug
-• Fixed encounter population multiplier
-• Fixed Dungeons skipping event text
-• Added 13 New raider names
-• Added Current territory display to menu
-• Fixed titan extra keypress bug
-• Added some titan region friendly encounters
-• Added New Region Danger system
+* Expanded and buffed coin gambler perk
+* Added Great weapon dungeon loot
+* Added 3 dud dungeon loot encounters
+* Added 3 skill magazines to dungeon loot
+* Added one new skill book to dungeon loot
+* Fixed chance of $0 from coin gambler
+* Fixed Brown-robed monk bugs (credit /u/LeVentNoir)
+* Fixed Titan loop bug (credit /u/LeVentNoir)
+* Fixed Titan loot issue
+* Fixed Notched condition text bug
+* Added Intelligence skill to the game
+* Buffed Studdedskin perk to do 5x damage
+* Added Intelligence response to coin in rock
+* Fixed weird weapon scrap bug
+* Added Scrap master perk (credit /u/TheMoonIsFurious)
+* Fixed nomad passing cls bug
+* Fixed hermit in town text bug
+* Fixed Goliath titan flee reward bug
+* Fixed titan flee reward bug
+* Fixed Coin gambler display bug
+* Fixed encounter population multiplier
+* Fixed Dungeons skipping event text
+* Added 13 New raider names
+* Added Current territory display to menu
+* Fixed titan extra keypress bug
+* Added some titan region friendly encounters
+* Added New Region Danger system
 
 ## 0.7.2 [Link](http://www.mediafire.com/download/lvx8p8p8vjpb6ww/TheWastes+0.7.2.zip)
 Changelog 13/07/15
