@@ -1,3 +1,62 @@
+## 0.7.4 [Link](
+Changelog 15/07/15 Version 0.7.4
+
+Hey guys, todays update is quite packed, we've got a bunch of new weapon conditions and a few new features and aesthetics, due to the new weapon expansions and the elite shop I have now expanded weapon colours, so rarer weapons will have different colours. Also the elite shop is a twice as rare so it won't be so easy to get super-amazing weapons.
+There are now chances of finding nomans regions, regions completely devoid of all human life, you won't find any towns or traders, tribals or raiders here. Also you can no longer tell what will be in the dungeon you are exploring just by going inside, you will have to fight one to know what it is (making the tracker perk more valuable) and a few other features I'm too tired to talk about.
+
+* Added Lightly split weapon condition
+* Added Heavily split weapon condition
+* Added split weapon condition
+* Added stained weapon condition
+* Fixed region clear xp not causing insta level up
+* Fixed chest cut text bug
+* Made brown robed monk rarer
+* Fixed the scrappy perk not working past rank 1
+* Expanded weapon colours adding new ones at 5k 10k and 25k weps
+* Expanded the region level colour borders
+* Added titan footprint encounter
+* Added titan trapped encounter
+* Added titan dead hole encounter
+* Added titan trapped int check
+* Added titan raider battle encounter
+* Added Cold Weapon Condition
+* Added Plated weapon condition
+* Added Putrid weapon condition
+* Added Elite weapon condition
+* Added Cursed Weapon condition
+* Added Blessed Weapon condition
+* Added Filthy Weapon condition
+* Added Dirty Weapon condition
+* Added Hardened Weapon condition
+* Added Grand Weapon condition
+* Fixed scrappy durability bug
+* Fixed faction patroll screen clear bug
+* Set level requirement for mutant hunters
+* Added new buzzard encounter in nomands land
+* Doubled the amount of brown robed man dialogues
+* Added Warning sign encounter
+* Added nomans warning encounter
+* Added titans warning encounter
+* Added Nomans region subtype (no humans at all)
+* Fixed coin gambler ctd
+* Fixed fleeing from black blood cultist counts as kill
+* Added region sub type description
+* Added four new variant ascii graphics for city ruins
+* Added towns split encounter to towns
+* Brain damage now halves intelligence
+* Fixed tripronged dragon tail damage bug (credit /u/Smilge [1] )
+* Added Atom bomb encounter
+* Added Ruined brick wall
+* Added Pile of broken glass
+* Added Barbed wire fence
+* Added titan song encounter
+* Added Atom loot
+* Added Atom to Skills conversion
+* Added Atom bomb encounter
+* Added Unknown monster feature for dungeons
+* Added 7 new town names
+* Ps. 1-3-1 - 1-3-1 - 1-3-1-5-1-3-1 (song of the titan)
+
 ## 0.7.3 [Link](http://www.mediafire.com/download/48rk537j54b2sb3/TheWastes+0.7.3.zip)
 Changelog 14/07/15 Version 0.7.3
 
