@@ -1,4 +1,4 @@
-## 0.7.4 [Link](
+## 0.7.4 [Link](http://www.mediafire.com/download/6wl0pgz4ogip9rf/TheWastes+0.7.4.zip)
 Changelog 15/07/15 Version 0.7.4
 
 Hey guys, todays update is quite packed, we've got a bunch of new weapon conditions and a few new features and aesthetics, due to the new weapon expansions and the elite shop I have now expanded weapon colours, so rarer weapons will have different colours. Also the elite shop is a twice as rare so it won't be so easy to get super-amazing weapons.
