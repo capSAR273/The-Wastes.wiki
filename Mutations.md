@@ -46,7 +46,7 @@ The waste has a few ways you can accidentally or purposefully mutate your body. 
 * Unnaturally skilled(+1 perk per level)(+1 mutant level)
 
 ## Mutant Level
-With these fancy new mutations, people will start treating you differently. No, the Wastes isn't a tolerant or accommodating place for everyone. There are some people that don't take kindly to mutant, specifically ones that hunt them! Once you are mutant level 5, they will start hunting you into the wilderness so be wary of your mutant level.
+With these fancy new mutations, people will start treating you differently. No, the Wastes isn't a tolerant or accommodating place for everyone. There are some people that don't take kindly to mutant, specifically ones that hunt them! Once you are level 5 and have a mutant level of 10 or above, they will start hunting you into the wilderness so be wary of your mutant level.
 
 In the future, you might find traders that won't deal with mutants, towns that won't let you take shelter, or ones that will straight up shoot you on sight. Factions might even have an anti-mutant agenda, and actively seek you out as a bounty! On the less extreme end, you might find towns that let you in, but charge you more for services.
 
