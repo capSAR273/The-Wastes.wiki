@@ -1,3 +1,59 @@
+## 0.7.6 [Link](http://www.mediafire.com/download/xnk4bd1v7jhrykd/TheWastes+0.7.6.zip)
+Changelog 17/07/15 Version 0.7.6
+
+Hey guys, late update today because I wanted to make sure the dead regions were completely finished and because my laptop crashed and I lost a little bit of progress, if you find a dead region aside from desert devils and sandmen you will not find any living creatures at all, warzone's are coming next so stay tuned.
+Other notable features in this system are an improved lockpick system with autopick and properly added lock bashing, I have added a bunch of welsh and scottish names to the generator (#pride) and have added mutants to the world, as well as mirror mutants at high levels who will copy your stats but may be buffed up, so a raging mirror mutant might be the worst thing you have met once you are at level 100 with 25k str and you accidentally miss.
+New Desert region are and a shit ton of new encounters have also been added
+
+* Made severe brain damage also effect int
+* Added missing effect for regenerative blood
+* Added Hand cut to dumpster encounter
+* Added Looters to monster list
+* Added Super-Ghouls to monster list
+* Added Ghouls to monster list
+* Added Super Mutants to monster list
+* Added Mutants to monster list
+* Added Freak to monster list
+* Added Rotter to monster list
+* Added Mutant Reaver Toll post
+* Added over 100 new welsh and scottish names
+* Added Mirror Mutants, creatures with the same health as you
+* Added 4 new variants of desert region art (based on size)
+* Added explosion sound effect
+* Fixed nomans land out of the shadows bug
+* Added abdandoned raider outpost encounter
+* Added abandoned wasps nest encounter
+* Added Titan skull encounter
+* Fixed Nomans pair of beast encounter
+* Fixed xp reward in burnt flyer encounter
+* Added Dead Regions
+* Added placeholder for Warzone regions
+* Added ability to bash locks more than once
+* Fixed inhibility to try and bash and lockpick
+* Added ability to autopick (credit /u/fastfinge [1] )
+* Added lockpick level visual representation
+* Added decomposing sand corpse encounter
+* Fixed abadoned storefront no region
+* Added dead snake pit encounter
+* Fixed no endl in tracks encounter
+* Added Desert Shrub encounter
+* Added Desert Tire encounter
+* Added bird hallucination encoutner
+* removed bugged titan camp for now
+* Added dead region warning sign encounter
+* Fixed no rat dumpster bug
+* Fixed looking inside that text bug
+* Added abandoned rat nest encounter
+* Added abandoned lab shack
+* Fixed scientist in nomans region bug
+* Added abandoned shack nest encounter
+* Fixed maik letter text
+* Fixed text bug for crater region find coin
+* Added Dead Region mutant hunters
+* Added abandoned mountain lion den
+* Added Scorched baseball pitch
+* Added abandoned raider baseball pitch
+
 ## 0.7.5 [Link](http://www.mediafire.com/download/notybbp551q9spp/TheWastes+0.7.5.zip)
 Changelog 16/07/15 Version 0.7.5
 
