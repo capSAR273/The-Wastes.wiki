@@ -1,4 +1,4 @@
-## 0.7.5 [Link]( )
+## 0.7.5 [Link](http://www.mediafire.com/download/notybbp551q9spp/TheWastes+0.7.5.zip)
 Changelog 16/07/15 Version 0.7.5
 
 Hey guys, little update today but I'm planning on moving back to working on the inventory system tomorrow, today I've added a few encounters, hopefully full support for blind/visually impaired players and a bunch of new monster conditions.
