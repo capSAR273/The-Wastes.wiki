@@ -1,3 +1,31 @@
+## 0.7.5 [Link]( )
+Changelog 16/07/15 Version 0.7.5
+
+Hey guys, little update today but I'm planning on moving back to working on the inventory system tomorrow, today I've added a few encounters, hopefully full support for blind/visually impaired players and a bunch of new monster conditions.
+I have also added a new dungeon reward and a new cheat... tip... don't call the UK police on the main menu.
+
+* Added Windblown flyer nomans encounter
+* Added No mans self talk encounter
+* Added No mans presence encounter
+* Added Mined Ore Vien encounter
+* Added 46 New Raider names
+* Added Option to Disable Ascii
+* Added Option to disable Sound
+* Made Sandstorm resets less common
+* Made Sandstorms chance of no effect
+* Updated ingame credits
+* Added dynamic dumpster encounter
+* Added druggedness to the game
+* Added secret menu code
+* Fixed Shack stack encounter bug
+* Added new dungeon reward
+* Added blind monster condition
+* Added insane monster condition
+* Added Fat monster condition
+* Added Bloated monster condition
+* Added Smelly monster condition
+* Added Crusty monster condition
+
 ## 0.7.4 [Link](http://www.mediafire.com/download/6wl0pgz4ogip9rf/TheWastes+0.7.4.zip)
 Changelog 15/07/15 Version 0.7.4
 
