@@ -1,3 +1,23 @@
+## 0.7.7 [Link](https://www.dropbox.com/s/x8ejtkbch9jqa9p/TheWastes%200.7.7.zip?dl=1)
+Changelog 18/07/15 Version 0.7.7
+
+Todays update is a tiny one like the updates I used to release before the sub picked up, working hard on the inventory system implementation and the other randomised content, big stuff coming soon, for now I've added a few fixes for stuff added by the last few updates and three new game starts, you can play as a :
+Welp (50hp, 1str, 1agi, 1int)
+Coward (300hp, 10str, 10agi, 10int)
+Deadman (10hp, 1str, 1agi, 1int)
+These are so you can play around a little more, coward makes it easier for those of you finding it too hard and the other two add a new challenge for your veterans, Deadman may be near impossible so good luck.
+Welp edition (enter 13 into the main menu)
+Coward edition (enter 31 into the main menu)
+Deadman edition (enter 66 into main menu)
+
+* Fixed sinkhole text skip bug
+* Fixed lock level bug
+* Fixed dumpster text bug
+* Fixed enable disable sound display bug
+* Fixed atom bug being 9 not 0
+* Fixed barbed wire fence text bug
+* Fixed an pile of vials text bug
+
 ## 0.7.6 [Link](http://www.mediafire.com/download/xnk4bd1v7jhrykd/TheWastes+0.7.6.zip)
 Changelog 17/07/15 Version 0.7.6
 
