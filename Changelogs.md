@@ -1,3 +1,30 @@
+## 0.7.8 [Link](https://www.dropbox.com/s/w11qwsdb6rnh6g8/TheWastes%200.7.8.zip?dl=1)
+Changelog 25/07/15 Version 0.7.8
+
+Todays update fixes a few things that have been bugging the last version and adds a few little things, also you can test the player modding by adding you own food and food manufacturers to the text files, if you need to know how to do it just let me know. The food generator isnt in the game yet but you can still play with it in the options menu.
+
+* Fixed atom issues
+* Fixed dungeon flee issues
+* Added 12 new dungeon parts
+* Buffed lockpick stats
+* Nerfed lockpick difficulty
+* implemented lockpick system where missing
+* Added armory to air force base dungeons
+* Added Barbed Wire Wound Encounter
+* Added Dead Creature Barbed Wire Encounter
+* Fixed large vein or ore text bug
+* Fixed there is a few shells text bug
+* Fixed your noticed a there is text bug
+* Fixed an crater rock text bug
+* Added Watchtower warzone encounter
+* Added abandoned watchtower encounter
+* Added abandoned trench encounter
+* Added row of trenches encounter
+* Added several rows of trenches encounter
+* Added Battlefield remnants encounter
+* Added abandoned military checkpoint encounter
+* Added Food Generator to the menu (to play with)
+
 ## 0.7.7 [Link](https://www.dropbox.com/s/x8ejtkbch9jqa9p/TheWastes%200.7.7.zip?dl=1)
 Changelog 18/07/15 Version 0.7.7
 
