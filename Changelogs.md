@@ -1,3 +1,35 @@
+## 0.7.9 [Link](https://www.dropbox.com/s/0enxq7l0tfp9srp/TheWastes%200.7.9.zip?dl=1)
+Changelog 02/08/15 Version 0.7.9
+
+Hey guys, its been a while but I've had a lot of stuff happen recently and also had to recode about a weeks worth of progress after a weird issue with my computer which is still being a pain in the arse, all that aside more progress has been made and I've added a few new things, too much food to list, fixed a few issues ect.
+Biggest changes are firstly squared progression (leveling up will now be alot easier at higher levels to the point I may have to nerf intelligence and quicklearner) a few new encounters have been added including Wasteland Cockroach racing!! A wasteland rank system that reflects your current level (similar to fallout minus the karmaic variations) and finally a fat wad of new food types that don't really matter just yet however inventory is very near implementation and while it wont be 100% complete, it will work well and I'm currently looking at the ability to find junk misc items like pipes and wrenches and frying pans and allow the player to permanently convert them to weapons in the inventory!
+In summary, sorry for the lateness, thanks for sticking with me and enjoy!
+
+* Fixed the no death upon glass cut bug (credit /u/Smilge [1] )
+* Fixed factions being generated for dead and nomans region
+* Fixed locked crate clear screen bug
+* Added explosion for atom bomb encounter
+* Added 100+ new food items
+* Added collapsed shelter encounter
+* Added Collapsed war shelter encounter
+* Added Titan crushed shelter encounter
+* Added Abandoned shelter encounter
+* Added Mule to monster generator
+* Added Mere to monster generator
+* Added Donkey to monster generator
+* Added Horse to monster generator
+* Added Critter to monster generator
+* Added Wasteland Level Rank System
+* Added Squared Progression (credit /u/darkempathy [2] )
+* Added Death prefix for creatures
+* Added Titan eaten egg encounter
+* Added long dead egg encounter
+* Added Blown up egg patch encounter
+* Added egg patch encounter
+* Added rail track encounter
+* Fixed Ability to exit generators
+* Added Cockroach Racing ring encounter
+
 ## 0.7.8 [Link](https://www.dropbox.com/s/w11qwsdb6rnh6g8/TheWastes%200.7.8.zip?dl=1)
 Changelog 25/07/15 Version 0.7.8
 
