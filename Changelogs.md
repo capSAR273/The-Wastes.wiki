@@ -1,3 +1,75 @@
+## 0.8.0 [Link](https://www.dropbox.com/s/o6djyzvlkmm2f5t/TheWastes%200.8.zip?dl=1)
+Changelog 11/08/15 Version 0.8
+
+FUCK YES! after weeks of issues with work/life and the lost code I have finally got the inventory system in the game, its nowhere near complete but it does work! I expect there to be some bugs but for the most part it should work, there are quite alot of new things added and tons of fixes, there is a little starter inventory and for the moment inventory carries over each game.
+Main things in todays update are lots of bug fixes, a few new encounters including the god of the wastes with catastrophic effects that I won't spoil, also vials are now completely screwed, thing you can start a new game a know everything about vials, WRONG! no more insider meta knowledge! Now vials are randomly assigned a type, black vials might act like original green ones, however you might find that all vials are like original black vials and give super mutations, or perhaps they are all bad and give terrible effects! Mutations won't be so much of a sure thing each playthrough anymore!
+Enjoy!
+
+* Fixed Merchant name not being displayed during combat
+* Added ability to trade and attack the same trader
+* Removed Lockpick on screen display
+* Fixed ruined storefront options display bug
+* Added new lockpick display when lockpicking
+* Added Fourth tier for item price in traders
+* Fixed lockpick display issue
+* Added bombed storefront encounter
+* Added Inventory access with 0 key
+* Fixed mad woman attack bug
+* Fixed 0 glitch cheat in skills menu
+* Disabled explosion sound due to issue
+* Fixed money gain corpse glitch bug
+* Added Desert corpse encounter
+* Added Mountain Corpse encounter
+* Addd Crater corpse encounter
+* Added City corpse encounter
+* Fixed merchant money nonreset bug
+* Fixed surrender text color bug
+* Fixed false boss bug
+* Added abandoned storefront merchant encounter
+* Added Lone scavenger storefront encounter
+* Added Pack of scavengers stroefront encounter
+* Added group of organised scavengers encounter
+* Added new scavenger king unique boss
+* Added Storefront monsters encounter
+* Added Storefront raider base encounter
+* Fixed crate loot issue
+* Updated several loots with new loot
+* Fixed insta level up from killing weapon merchant issue
+* Added desert town placeholder
+* Added Dry water well
+* Added Well Stash Encounter
+* Nerfed gold upgrade increase
+* Added value upgrade buff to each ore upgrade
+* Vials types change each game, red might be black and black might be green
+* Fixed loot container in the sand
+* Added rotten corpse buried
+* Fixed watchtower screenclear bug
+* Fixed friendly nomad combat bug
+* Fixed nomad hut loot
+* Fixed locked crate loop bug
+* Fixed Twisted Typo (ezekedesVice)
+* Fixed mountain hermit text not showing
+* Added God of the wastes
+* Added Ability to destroy the wastes for good
+* Fixed the dungeon invenotry bug
+* Fixed Scorches caracsses bug
+* Fixed Warzone Army faction name spacing errors
+* Added Titan Battle to bones in the street encounter
+* Added caravan guards to trolley trader
+* Added Items more expensive in worse regions
+* Changed rusty boat description
+* Fixed Nomad text and toll bug
+* Fixed crater text issue
+* Fixed Atom Bomb Bug
+* Fully implemented inventory into most encounters
+* Fixed Merchant name bug
+* Fixed food item rads player crash bug
+* Fixed merchant money resetting to 0
+* Fixed Desert Towns
+
+Be aware guys the next few updates are going to be brutal, the game has gotten way to unbalanced recently with the addition of the new levelling system, bundle that with the ability to eat food to heal at your whim and the game is now too easy, in the near future I will be adding things that force monsters to be tougher in higher level regions much like how tougher monsters are blocked in lower regions, also titan regions will be terrifying and there will be another sub region type called a hellzone, there will be no friendly encounters, Everything will be there to fuck you up! with the inclusion of this I will be adding the ability to flee a region through certain encounters but with this you won't get xp for clearing it and the graveyard file will show that you fled from the region!
+That being said, Enjoy the game!
+
 ## 0.7.9 [Link](https://www.dropbox.com/s/0enxq7l0tfp9srp/TheWastes%200.7.9.zip?dl=1)
 Changelog 02/08/15 Version 0.7.9
 
