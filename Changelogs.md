@@ -1,3 +1,87 @@
+## 0.8.2 [Link](https://www.dropbox.com/s/6b8yabrhq2sd5sn/TheWastes%200.8.2.zip?dl=1)
+Changelog 16/08/15 Version 0.8.2
+
+This update seems to have pretty much turned into a canned food update but sometimes its nice to puff out a whole load of game content, there are a few little bugfixes and now stormy regions are fully implemented, so pretty much avoid them because they will mess you up (will add stormrider perks soon to act similarly to mountain climber with climbing) also Hellzone regions have a new soundtrack and a few more encounters.
+
+**BUGFIXES**
+* Fixed Bullet shell bug
+* Fixed Weapon merchant fight
+* Fixed weapon trader text bug
+* Fixed dead hellzone roar encounter
+
+**MAJOR NEW CHANGES AND FEATURES**
+* Added and fully implemented Stormy regions
+* Added Hellzone soundtrack
+
+**NEW ENCOUNTERS AND CHANGES**
+* Added exploding bullet shells encounter
+* Added lone raider encounter
+* Added lone friendly raider encounter
+* Changed Tinned items to canned
+* Changed Ravioli to Beef Ravioli
+
+**NEW ITEMS**
+* Can of Chicken Noodle Soup
+* Can of Chili with Beans
+* Can of Diced Tomatoes
+* Can of Tomato Soup
+* Can of Cream of Mushroom Soup
+* Can of Dark-Red Kidney Beans
+* Can of Bean and Ham Soup
+* Can of Chunky Bean and Ham Soup
+* Can of Bacon and Beans
+* Can of Ham and Pea Soup
+* Can of Chunky Ham and Pea Soup
+* Can of Baked Beans
+* Can of Chicken and Rice Soup
+* Can of Pink Salmon
+* Can of Vegetable Beef
+* Can of Chunky Vegetable Beef
+* Can of Chicken Broth
+* Can of Chicken Vegetable Soup
+* Can of Chunky Chicken Vegetable Soup
+* Can of White Chicken
+* Can of White Chicken with Pepper
+* Can of White Chicken with Tomatoes
+* Can of Beef Ravioli in Tomato Sauce
+* Can of Chopped Clams
+* Can of Organic Lentil Soup
+* Can of Chili Soup
+* Can of Corn and Peppers
+* Can of Organic Pumpkin
+* Can of Stewed Tomatoes
+* Can of Carrots
+* Can of Potato Salad
+* Can of German Potato Salad
+* Can of Peeled Tomatoes
+* Can of Vegetarian Refried Beans
+* Can of Vegetarian Beans
+Can of Green Pea Soup
+Can of Clam Chowder Soup
+Can of Chick Peas
+Can of Smoked Oysters in Olive Oil
+Can of Refried Beans
+Can of Mild Green Chiles
+Can of Cream of Tomato Soup
+Can of Red Salmon
+Can of Artichoke Hearts
+Can of Giant White Beans
+Can of Refried Pinto Beans
+Can of Greek Chicken Soup
+Can of Coconut Soup
+Can of Pickled Peppers
+Can of Stir-Fry Mushrooms
+Can of Turnip Greens
+Can of Spaghetti Hoops
+Can of Spaghetti
+Can of Potato Soup
+Can of Chicken Pot Pie
+Can of Sardines
+Can of Green Beans
+Can of Cut Green Beans
+Can of Butter Beans
+Can of Spaghetti and Meatballs
+
 ## 0.8.1 [Link](https://www.dropbox.com/s/7e7z76hk7brnlnt/TheWastes%200.8.1.zip?dl=1)
 Changelog 15/08/15 Version 0.8.1
 
