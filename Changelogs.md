@@ -1,3 +1,48 @@
+## 0.8.1 [Link](https://www.dropbox.com/s/7e7z76hk7brnlnt/TheWastes%200.8.1.zip?dl=1)
+Changelog 15/08/15 Version 0.8.1
+
+Like the programming angel of death, I have spent the last few hours running through the code making the game nastier and tougher in an attempt to bring balance, after this update we are much closer to being balanced and challenging! The most notable changes have been the implementation of Hellzone region types with lots of hostile encounters within it, you can also choose between numerous regions and thanks to new criteria filters high level regions and titan regions will suck, pretty much avoid titan regions unless you are tough as hell.
+
+BUGFIXES
+* Fixed the passing through no menu bug (bugfix)
+* Fixed wasteland witch spacing bug (bugfix)
+* Fixed dumpster spacing bug (bugfix)
+* Fixed raider settlement text bug (bugfix)
+* Fixed region level titan fight bug (bugfix)
+* Fixed unable to escape roach racing (bugfix)
+* Fixed man in black text bug (bugfix)
+* Fixed Merchant loop bug (bugfix)
+* Fixed shadows bug (bugfix)
+* Fixed faction watchtower name error (bugfix)
+MAJOR NEW CHANGES AND FEATURES
+* Added multiple region choices
+* Nerfed XP gained from monsters
+* Added Minimum requirements for monsters in higher region levels
+* Added Inventory to combat
+* Added Preset starter Inventory each new game
+NEW ENCOUNTERS AND CHANGES
+* Added Scolding coin encounter
+* Added Hellzone Titan
+* Buffed merchant guards
+* Added Hellzone minimum creature criteria
+* Added Abandoned hut encounter
+* Added Cannibal mad woman hut
+* Added new non-random item strange meat
+* Added Witches Hut encounter
+* Added Witches Coven encounter
+* Added Mad woman hut encounter
+* Added Lady of the sun encounter
+* Added Dark Priestess encounter
+* Added Hellzone dead trader encounter
+* Added Hellzone trader battle encounter
+* Added completely charred corpse
+* Added Hellzone street bones fight
+* Added distant roar attack encounter
+* Added distant roar regular attack encounter
+* Added Tougher requirements for titan regions
+* Changed the region level colours
+* Added Merchants to notable kills
+ 
 ## 0.8.0 [Link](https://www.dropbox.com/s/o6djyzvlkmm2f5t/TheWastes%200.8.zip?dl=1)
 Changelog 11/08/15 Version 0.8
 
