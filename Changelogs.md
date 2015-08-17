@@ -1,3 +1,33 @@
+## 0.8.3 [Link](https://www.dropbox.com/s/3verkp4iq2kxtk1/TheWastes%200.8.3.zip?dl=1)
+Changelog 17/08/15 Version 0.8.3
+
+Today's update has a few fixes and a few features I've wanted to get out of the way, I've also added two new perks to try and keep things fresh but hopefully in the future there will be dozens of pages of perks. Aside from a few new encounters and a new Walking Corpse creature the biggest changes are that your starter inventory is now moddable (settings folder) and that weapon upgrading in town workshops is now automated which saves you clicking 1000 times to upgrade your weapon.
+
+**BUGFIXES**
+* Fixed region level bug
+* Fixed Bard perk being blocked
+* Fixed upgrading giving wrong bonuses
+* Fixed raider boss dupe bug
+* Fixed older names not showing bug
+* Fixed Bag of Strawberries food no stats item bug
+* Fixed elite weapon shops only giving 1 set of elite weapons
+
+**MAJOR NEW CHANGES AND FEATURES**
+* Made the starter inventory moddable
+* Added Auto Upgrading for weapons in workshops
+* Added New Perk "Appraisal" Now you can see the stats of items merchants are selling
+* Added New Perk "Repair Man" Now you can get more durability when you repair with scrap
+
+**NEW ENCOUNTERS AND CHANGES**
+* Added 10 new wasteland names to the npc name generator
+* Added food shipment dungeon loot
+* Added Pillar encounter
+* Added titan sleeping pillar encounter
+* Added Hellzone pillar encounter
+* Added Walking Corpse to monster generator
+* Added Striped Monster Condition
+* Added Bearded Monster Condition
+
 ## 0.8.2 [Link](https://www.dropbox.com/s/6b8yabrhq2sd5sn/TheWastes%200.8.2.zip?dl=1)
 Changelog 16/08/15 Version 0.8.2
 
