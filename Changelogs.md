@@ -14,12 +14,14 @@ Like the programming angel of death, I have spent the last few hours running thr
 * Fixed Merchant loop bug (bugfix)
 * Fixed shadows bug (bugfix)
 * Fixed faction watchtower name error (bugfix)
+
 **MAJOR NEW CHANGES AND FEATURES**
 * Added multiple region choices
 * Nerfed XP gained from monsters
 * Added Minimum requirements for monsters in higher region levels
 * Added Inventory to combat
 * Added Preset starter Inventory each new game
+
 **NEW ENCOUNTERS AND CHANGES**
 * Added Scolding coin encounter
 * Added Hellzone Titan
