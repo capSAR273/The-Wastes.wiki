@@ -3,7 +3,7 @@ Changelog 15/08/15 Version 0.8.1
 
 Like the programming angel of death, I have spent the last few hours running through the code making the game nastier and tougher in an attempt to bring balance, after this update we are much closer to being balanced and challenging! The most notable changes have been the implementation of Hellzone region types with lots of hostile encounters within it, you can also choose between numerous regions and thanks to new criteria filters high level regions and titan regions will suck, pretty much avoid titan regions unless you are tough as hell.
 
-BUGFIXES
+**BUGFIXES**
 * Fixed the passing through no menu bug (bugfix)
 * Fixed wasteland witch spacing bug (bugfix)
 * Fixed dumpster spacing bug (bugfix)
@@ -14,13 +14,13 @@ BUGFIXES
 * Fixed Merchant loop bug (bugfix)
 * Fixed shadows bug (bugfix)
 * Fixed faction watchtower name error (bugfix)
-MAJOR NEW CHANGES AND FEATURES
+**MAJOR NEW CHANGES AND FEATURES**
 * Added multiple region choices
 * Nerfed XP gained from monsters
 * Added Minimum requirements for monsters in higher region levels
 * Added Inventory to combat
 * Added Preset starter Inventory each new game
-NEW ENCOUNTERS AND CHANGES
+**NEW ENCOUNTERS AND CHANGES**
 * Added Scolding coin encounter
 * Added Hellzone Titan
 * Buffed merchant guards
