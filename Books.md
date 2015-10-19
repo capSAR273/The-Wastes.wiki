@@ -29,6 +29,7 @@ There are many books out in the wastes for you literate wasters, found often amo
 #### Occult
 * To Serve Man
 * The 11 Laws of the Black-Bloods of Quezlar
+* Mysterious Codex
 
 #### Non-Fiction
 * Theories of the Well-Minded
