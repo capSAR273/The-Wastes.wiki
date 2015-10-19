@@ -2,18 +2,41 @@ There are many books out in the wastes for you literate wasters,
 
 ## Books by Type
 
-#### Poetry and Song
+#### Poetry & Song
 * Iguana Bill
+* The Man-Atop the Mountain
+* Oh Mutants
+* Bagbeard
+* Dirty Humans
+* Don't Kick the Nuke
+* The Mutant in the Hills
+* Ghoulies
 * The Song of Titans
 
 #### Reference
+* The Drug Addled Waster
 * Jimmies Guide to Makeshift Lockpicks
 * Big Book of Roach Racing
 * On Junk
 * On Hellzones
+* On Nomans Land
 * On Desert Devils
+* On Titans
 * On God
+* On Agent-X (randomly generated each game)
 * Climbers Guide
+
+#### Occult
+* To Serve Man
+* The 11 Laws of the Black-Bloods of Quezlar
+
+#### Non-Fiction
+* Theories of the Well-Minded
+* The Lives of Iguana Bill
+
+#### Biography & Autobiography
+* I, Raider
+* Words of A Mountain Monk
 
 #### Fiction
 * Dreadon Trillogy - Book I
@@ -30,3 +53,7 @@ There are many books out in the wastes for you literate wasters,
 #### Educational
 * Nuclear Reactor Cores - A learners Manual
 * Geometry 101
+
+#### Jokes & Riddles
+* Riddle Book
+* Wastes Jokes
