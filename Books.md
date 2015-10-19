@@ -1,4 +1,4 @@
-There are many books out in the wastes for you literate wasters,
+There are many books out in the wastes for you literate wasters, found often among ruins and among the wares of traders and travelers, not a great deal of nomadic wastelanders are literate but many recognize the value of book stored knowledge and so it is sold as a valuable resource to those who can read them. The best place to find books are in libraries within bunkers out in the wastes, if indeed those bunkers haven't yet been raided or scavenged by somebody.
 
 ## Books by Type
 
