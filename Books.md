@@ -54,6 +54,7 @@ There are many books out in the wastes for you literate wasters, found often amo
 #### Educational
 * Nuclear Reactor Cores - A learners Manual
 * Geometry 101
+* How to Juggle
 
 #### Jokes & Riddles
 * Riddle Book
