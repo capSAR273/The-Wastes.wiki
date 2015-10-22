@@ -12,6 +12,7 @@ There are many books out in the wastes for you literate wasters, found often amo
 * The Mutant in the Hills
 * Ghoulies
 * The Song of Titans
+* The Three-Eyed Sheep
 
 #### Reference
 * The Drug Addled Waster
